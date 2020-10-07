@@ -25,7 +25,7 @@ AK, AZ, HI, IA, KY, MN, SC, UT, WY
 * We could also check if there are inspection records for private prisons from these states prior to 2010. 
 * Comparison between states is challenging. If we do want to do any comparison we should compare like with like. Meaning we should compare states that have similar types of OSHA coverage. 
 * It might be interesting to visualize this lack of coverage in some way. Perhaps showing how many facilities there actually are compared to what we have in our dataset. 
-* We know that (the Federal Bureau of Prisons also has their own OSH program)[https://www.bop.gov/policy/progstat/1600_011.pdf]. Perhaps prisons are inspected under this umbrella rather than OSHA. We should send in a FOIA request (see (#issue9)[https://github.com/Carceral-Ecologies/Caceral-OSHA-Data/issues/9]) for additional data. 
+* We know that (the Federal Bureau of Prisons also has their own OSH program)[https://www.bop.gov/policy/progstat/1600_011.pdf]. Perhaps prisons are inspected under this umbrella rather than OSHA. We should send in a FOIA request. See (#issue9)[https://github.com/Carceral-Ecologies/Caceral-OSHA-Data/issues/9] for additional data. 
 
 
 Date: October 7, 2020
