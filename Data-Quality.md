@@ -1,0 +1,33 @@
+# Missing Data
+
+OSHA coverage differs by state. Some states are covered by federal OSHA (which does not cover public employees), some states have plans that add additional coverage for state or local employees and some states have state plans covering both public and private employees. You can see a [map of OSHA coverage by state here](https://www.osha.gov/stateplans).
+
+Likely due to these differences in coverage some states are not included in our dataset. Our dataset is also limited to prison facilities from 2010 to 2019. Perhaps some prison facilities were inspected prior to 2010; however, this means that no prisons from the below federal states have been inspected in the past 10 years. 
+
+**Federal OSHA States missing from the dataset:**
+DE, KS, MT, NE, ND, RI, SD
+
+Additionally, some federal OSHA states in the dataset only appear to have inspection records from federal run prison facilities, but not private. We should examine if these states have private prison facilities and how many to get a sense if missingness is because there are no private facilities in that state. 
+
+**Federal OSHA states with inspection records only from federal prisons**
+PA, MS, FL, WV, AL, AR, LA, MA, OK
+
+Overall there also appears to be a lack of private prisons inspected in both states with plans coverage public employees and states with their own state plans covering both private and public employees. 
+
+**States with plans covering only public/local employees that also do not have any inspection records for private prisons**
+IL, NY, CT, VI
+
+**States with plans covering both public and private employees that also do not have any inspection records for private prisons**
+AK, AZ, HI, IA, KY, MN, SC, UT, WY
+
+**How might this affect data analysis?**
+* We need to check how many private prisons are in the above states to get a sense of just how much missingness there is. Perhaps there are no private prisons in our dataset because there are no private prisons in those states (but this seems unlikely). 
+* We could also check if there are inspection records for private prisons from these states prior to 2010. 
+* Comparison between states is challenging. If we do want to do any comparison we should compare like with like. Meaning we should compare states that have similar types of OSHA coverage. 
+* It might be interesting to visualize this lack of coverage in some way. Perhaps showing how many facilities there actually are compared to what we have in our dataset. 
+* We know that the Federal Bureau of Prisons 
+
+
+Date: October 7, 2020
+Contributor: Savannah Hunter
+
