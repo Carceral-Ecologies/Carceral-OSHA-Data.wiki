@@ -54,4 +54,13 @@ Indiana has two numbers attached. Each number seems to be a unique facility.
 * 108957 - INDIANA DEPARTMENT OF CORRECTIONS
 * 108918 - INDIANA DEPARTMENT OF CORRECTION
 
+MN uses numbers (sometimes) too. But they have different numbers and appear to be the same facility.
+* 97197 - MN DEPARTMENT OF CORRECTIONS - LINO LAKES - 7525 4TH AVE (Activity_nr = 343069472)
+* 98216 - MN DEPARTMENT OF CORRECTIONS - LINO LAKES - 7525 4TH AVE (Activity_nr = 343484531)
+
+NC uses numbers (sometimes) too. But they have different numbers and appear to be the same facility.
+* 342988581	137238 - COUNTY OF STOKES - JAIL	1013 MAIN STREET
+* 343747986	140951 - COUNTY OF STOKES - JAIL	1013 MAIN STREET
+
+
 
