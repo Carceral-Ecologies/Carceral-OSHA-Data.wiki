@@ -31,3 +31,18 @@ AK, AZ, HI, IA, KY, MN, SC, UT, WY
 Date: October 7, 2020
 Contributor: Savannah Hunter
 
+
+# Data Format 
+
+The OSHA inspections data is organized with each activity number as a row. The activity number is a unique number assigned by OSHA for a specific investigation of a facility. A facility could be inspected several times in its history and it will be assigned a unique activity number each time it is inspected. This is important to understand because the analysis currently cannot be done at the facility level but at the activity number level. 
+
+The OSHA violations data is organized in long format with each row being a violation. Some facilities have one violation and some have many. It is important to remember that each row is not necessarily a unique facility or activity number but rather a unique violation. 
+
+Each violation has an activity number attached to it and we use that number to link the violations data to the inspections data. Creating the combined dataset. This dataset is also in long format with each row being a unique violation. The descriptive analysis file converts this dataset to wide format so that each row is an activity number making it easier to interpret. 
+
+Once we get the facility names cleaned we can organize the data by facility and check for multiple activity numbers.
+
+Date: October 13, 2020
+Contributor: Savannah Hunter
+
+
