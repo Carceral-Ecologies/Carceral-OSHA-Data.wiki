@@ -50,17 +50,29 @@ Contributor: Savannah Hunter
 
 Some facilities have a number attached to their name. How are these numbers determined? Is there a pattern to the numbers? Do we need to keep the numbers attached? 
 
-Indiana has two numbers attached. Each number seems to be a unique facility. 
-* 108957 - INDIANA DEPARTMENT OF CORRECTIONS
-* 108918 - INDIANA DEPARTMENT OF CORRECTION
+Indiana has two numbers attached. Each number seems to be a unique facility because they have different addresses.
+* 343496048	108957 - INDIANA DEPARTMENT OF CORRECTIONS	4490 REFORMATORY RD
+* 343499539	108918 - INDIANA DEPARTMENT OF CORRECTION	711 GREEN ROAD
 
-MN uses numbers (sometimes) too. But they have different numbers and appear to be the same facility.
+
+MN uses numbers (sometimes) too. But they have different numbers and appear to be the same facility but different inspections.
 * 97197 - MN DEPARTMENT OF CORRECTIONS - LINO LAKES - 7525 4TH AVE (Activity_nr = 343069472)
 * 98216 - MN DEPARTMENT OF CORRECTIONS - LINO LAKES - 7525 4TH AVE (Activity_nr = 343484531)
 
-NC uses numbers (sometimes) too. But they have different numbers and appear to be the same facility.
+NC uses numbers (sometimes) too. But they have different numbers and appear to be the same facility but different inspections.
 * 342988581	137238 - COUNTY OF STOKES - JAIL	1013 MAIN STREET
 * 343747986	140951 - COUNTY OF STOKES - JAIL	1013 MAIN STREET
 
+OR uses numbers (sometimes) too. For the most part it seems like the numbers are like activity_nrs. Each number is unique to the investigation. But there are some inconsistencies (this isn't all of them). For Oregon the number before the name seems unnecessary because we already have an activity_nr showing the inspection is unique. 
+* 344454335	317724881 - MULTNOMAH COUNTY	1120 SW 3RD AVE - This facility has a number
+* 317339257	MULTNOMAH COUNTY	1120 SW 3RD AVENE STE 400 - This one doesn't. 
+* 342366937	317716993 - STATE OF OREGON DEPARTMENT OF CORRECTIONS	24499 SW GRAHAMS FERRY RD - Has a number
+* 313682213	STATE OF OREGON DEPARTMENT OF CORRECTIONS	24499 SW GRAHAMS FERRY RD - Doesn't have a number
+* 340954213	317709782 - STATE OF OREGON DEPARTMENT OF CORRECTIONS	2575 CENTER ST NE - Has a number
+* 316639483	STATE OF OREGON DEPARTMENT OF CORRECTIONS	2575 CENTER ST NE - Doesn't have a number
+
+Overall it seems like these numbers listed before facility names are like activity_nrs. They are unique to the inspection, not the facility. So we can probably remove them. However, in the case of Indiana we would have to make sure we knew it was a different facility by looking at the address. Otherwise by the name alone they appear to be the same facility. 
+
+Something else to think about is the idea of facility versus entity. Many of these are overseen by the same state office like Indiana Dept of Corrections. So the question is if we are interested in the state's record or if we are interested in the facility's record. 
 
 
