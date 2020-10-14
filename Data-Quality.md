@@ -54,7 +54,6 @@ Indiana has two numbers attached. Each number seems to be a unique facility beca
 * 343496048	108957 - INDIANA DEPARTMENT OF CORRECTIONS	4490 REFORMATORY RD
 * 343499539	108918 - INDIANA DEPARTMENT OF CORRECTION	711 GREEN ROAD
 
-
 MN uses numbers (sometimes) too. But they have different numbers and appear to be the same facility but different inspections.
 * 97197 - MN DEPARTMENT OF CORRECTIONS - LINO LAKES - 7525 4TH AVE (Activity_nr = 343069472)
 * 98216 - MN DEPARTMENT OF CORRECTIONS - LINO LAKES - 7525 4TH AVE (Activity_nr = 343484531)
@@ -70,6 +69,13 @@ OR uses numbers (sometimes) too. For the most part it seems like the numbers are
 * 313682213	STATE OF OREGON DEPARTMENT OF CORRECTIONS	24499 SW GRAHAMS FERRY RD - Doesn't have a number
 * 340954213	317709782 - STATE OF OREGON DEPARTMENT OF CORRECTIONS	2575 CENTER ST NE - Has a number
 * 316639483	STATE OF OREGON DEPARTMENT OF CORRECTIONS	2575 CENTER ST NE - Doesn't have a number
+
+WA also uses numbers (sometimes). Like above the number is unique to the activity_nr, not the facility.
+* 340715705	WA317936834 - STATE OF WASHINGTON DEPT OF CORRECTIONS	1403 COMMERCIAL STREET - Here their number is the same bc same activity_nr
+* 340715705	WA317936834 - STATE OF WASHINGTON DEPT OF CORRECTIONS	1403 COMMERCIAL STREET
+* 340926385	WA317937963 - STATE OF WASHINGTON DEPT OF CORRECTIONS	MCNEIL ISLAND35 SETLERS RD - Here the numbers are different because different facilities
+* 340926419	WA317937896 - STATE OF WASHINGTON DEPT OF CORRECTIONS	MCNEIL ISLANDPO BOX 881460
+
 
 Overall it seems like these numbers listed before facility names are like activity_nrs. They are unique to the inspection, not the facility. So we can probably remove them. However, in the case of Indiana we would have to make sure we knew it was a different facility by looking at the address. Otherwise by the name alone they appear to be the same facility. 
 
