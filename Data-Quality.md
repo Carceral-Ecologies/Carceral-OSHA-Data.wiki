@@ -46,3 +46,12 @@ Date: October 13, 2020
 Contributor: Savannah Hunter
 
 
+# Facility Names
+
+Some facilities have a number attached to their name. How are these numbers determined? Is there a pattern to the numbers? Do we need to keep the numbers attached? 
+
+Indiana has two numbers attached. Each number seems to be a unique facility. 
+* 108957 - INDIANA DEPARTMENT OF CORRECTIONS
+* 108918 - INDIANA DEPARTMENT OF CORRECTION
+
+
