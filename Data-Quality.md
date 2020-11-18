@@ -82,6 +82,10 @@ Overall it seems like these numbers listed before facility names are like activi
 Something else to think about is the idea of facility versus entity. Many of these are overseen by the same state office like Indiana Dept of Corrections. So the question is if we are interested in the state's record or if we are interested in the facility's record. 
 
 # Facility Names -  California Analysis Specific
+For this analysis I am attempting to understand what facilities are in our data compared to the population of all prisons in CA. I am comparing our dataset to the HIFLD. However, we need to clean the facility names in the OSHA data in order to be able to make comparisons to HIFLD. These are data quality/methodology issues encountered in this analysis.
 
-HIFLD Data
+Method for Cleaning Facility Names
+I converted the OSHA dataset to wide format by facility name. Then I sorted by zipcode. I then compared facility names with identical zipcodes. If they appeared to be similar but had slightly different names I renamed facilities to the titles that appeared in the HIFLD data. 
+
+HIFLD Data Issues
 * There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
