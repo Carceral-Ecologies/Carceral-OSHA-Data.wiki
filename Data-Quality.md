@@ -89,7 +89,10 @@ I converted the OSHA dataset to wide format by facility name. Then I sorted by z
 
 Some of the facilities in the HIFLD are likely have multiple departments or serve multiple functions. For example, ["PITCHESS DETENTION CENTER-EAST"](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility) provides "provides correctional programs, disaster services, environmental services, holiday assistance, law enforcement services, substance abuse services and youth services for the unincorporated areas of Los Angeles County and contracting cities." However, in HIFLD it is listed as one facility. For our purposes I also treat it as one facility (the OSHA dataset has it listed multiple times under similar but not identical names). 
 
-**How this method be limiting?**
+**Exceptions:**
+* HIFLD treats CENTRAL JAIL COMPLEX in Santa Ana as one facility. But looking at the OSHA data it is too different to justify doing that. We have a coroner's office and an inmate health care facility and a jail. 
+
+**How might this method be limiting?**
 
 One way in which cleaning facility names in order to make them identical may be limiting is that facility names may reveal something about the institution. 
 * For example, "RJ DONOVAN CORRECTIONAL FACILITY PIA SHOE FACTORY" seems to indicate that prison labor occurs here. But in changing the name to the HIFLD "R J DONOVAN CORRECTIONAL FACILITY (RJD)" that bit of information is lost.
