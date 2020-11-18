@@ -81,4 +81,7 @@ Overall it seems like these numbers listed before facility names are like activi
 
 Something else to think about is the idea of facility versus entity. Many of these are overseen by the same state office like Indiana Dept of Corrections. So the question is if we are interested in the state's record or if we are interested in the facility's record. 
 
+# Facility Names -  California Analysis Specific
 
+HIFLD Data
+* There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
