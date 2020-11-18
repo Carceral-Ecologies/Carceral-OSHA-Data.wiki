@@ -91,3 +91,6 @@ Some of the facilities in the HIFLD are likely have multiple departments or serv
 
 HIFLD Data Issues
 * There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
+
+Date: November 17, 2020
+Contributor: Savannah Hunter
