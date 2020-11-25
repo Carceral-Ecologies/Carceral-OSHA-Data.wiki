@@ -97,9 +97,10 @@ Some of the facilities in the HIFLD are likely have multiple departments or serv
 One way in which cleaning facility names in order to make them identical may be limiting is that facility names may reveal something about the institution. 
 * For example, "RJ DONOVAN CORRECTIONAL FACILITY PIA SHOE FACTORY" seems to indicate that prison labor occurs here. But in changing the name to the HIFLD "R J DONOVAN CORRECTIONAL FACILITY (RJD)" that bit of information is lost.
 * For example, US DEPT OF JUSTICE BUREAU OF PRISONS VICTORVILLE has multiple facilities with different security levels. Only some of the entries in OSHA indicate this. So I labeled them all as "USP VICTORVILLE". We lose specificity. Part is an issue with the OSHA data. Part is an issue on in my coding because I choose to make them all uniform for parsimony. 
+* For example, changing various activity numbers to SALINAS VALLEY STATE PRISON (SVSP) means we lose that the incident was isolated at one of the mental health facilities.
 
 **HIFLD Data Issues**
 * There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
 
-Date: November 17, 2020
+Date: November 24, 2020
 Contributor: Savannah Hunter
