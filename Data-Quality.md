@@ -85,11 +85,15 @@ Something else to think about is the idea of facility versus entity. Many of the
 For this analysis I am attempting to understand what facilities are in our data compared to the population of all prisons in CA. I am comparing our dataset to the HIFLD. However, we need to clean the facility names in the OSHA data in order to be able to make comparisons to HIFLD. These are data quality/methodology issues encountered in this analysis.
 
 **Method for Cleaning Facility Names**
-I converted the OSHA dataset to wide format by facility name. Then I sorted by zipcode. I then compared facility names with identical zipcodes. If they appeared to be similar but had slightly different names I renamed facilities to the titles that appeared in the HIFLD data. 
+I converted the OSHA dataset to wide format by facility name. Then I sorted by zipcode. I then compared facility names with identical zipcodes. If they appeared to be similar but had slightly different names I renamed facilities to the titles that appeared in the HIFLD data. I typically re-named "smaller" facilities or departments to the name of the larger facility in line with how the HIFLD data appears to consider these facilities.
 
-Some of the facilities in the HIFLD are likely have multiple departments or serve multiple functions. For example, ["PITCHESS DETENTION CENTER-EAST"](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility) provides "provides correctional programs, disaster services, environmental services, holiday assistance, law enforcement services, substance abuse services and youth services for the unincorporated areas of Los Angeles County and contracting cities." However, in HIFLD it is listed as one facility. For our purposes I also treat it as one facility (the OSHA dataset has it listed multiple times under similar but not identical names). 
+Examples of the facilities in the HIFLD are likely have multiple departments or serve multiple functions. 
 
-Stockton has three youth correctional facilities according to the HIFLD data. However, it is impossible in the OSHA data to determine which is which. I am naming them all N.A. CHADERJIAN YOUTH CORRECTIONAL FACILITY because this is what google shows at the address and the majority of the Stockton facilities are called this already. 
+* For example, ["PITCHESS DETENTION CENTER-EAST"](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility) provides "provides correctional programs, disaster services, environmental services, holiday assistance, law enforcement services, substance abuse services and youth services for the unincorporated areas of Los Angeles County and contracting cities." However, in HIFLD it is listed as one facility. For our purposes I also treat it as one facility (the OSHA dataset has it listed multiple times under similar but not identical names). 
+* Stockton has three youth correctional facilities according to the HIFLD data. However, it is impossible in the OSHA data to determine which is which. I am naming them all N.A. CHADERJIAN YOUTH CORRECTIONAL FACILITY because this is what google shows at the address and the majority of the Stockton facilities are called this already. 
+* Folsom prison in Represa has multiple facilities I used the address to determine whether or not they were part of the old or new Folsom prison. I also renames CA CORRECTIONS AND REHAB DIVISION OF FACILITY PLANNING CONSTRUCTION AND MANAGEMENT and CA CORRECTIONAL HEALTH CARE SERVICES to CALIFORNIA STATE PRISON, SACRAMENTO (SAC)(AKA New Folsom State Prison). 
+
+
 
 **Exceptions:**
 * HIFLD treats CENTRAL JAIL COMPLEX in Santa Ana as one facility. But looking at the OSHA data it is too different to justify doing that. We have a coroner's office and an inmate health care facility and a jail. 
@@ -100,9 +104,10 @@ One way in which cleaning facility names in order to make them identical may be 
 * For example, "RJ DONOVAN CORRECTIONAL FACILITY PIA SHOE FACTORY" seems to indicate that prison labor occurs here. But in changing the name to the HIFLD "R J DONOVAN CORRECTIONAL FACILITY (RJD)" that bit of information is lost.
 * For example, US DEPT OF JUSTICE BUREAU OF PRISONS VICTORVILLE has multiple facilities with different security levels. Only some of the entries in OSHA indicate this. So I labeled them all as "USP VICTORVILLE". We lose specificity. Part is an issue with the OSHA data. Part is an issue on in my coding because I choose to make them all uniform for parsimony. 
 * For example, changing various activity numbers to SALINAS VALLEY STATE PRISON (SVSP) means we lose that the incident was isolated at one of the mental health facilities.
+* Generalizing the facility name may have us run into issues where the same facility names has different attributes (that you would like would be the same) like whether or not the facility was private, public, or federally run. 
 
 **HIFLD Data Issues**
 * There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
 
-Date: November 24, 2020
+Date: December 1, 2020
 Contributor: Savannah Hunter
