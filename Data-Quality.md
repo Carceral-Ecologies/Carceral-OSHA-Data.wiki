@@ -106,6 +106,9 @@ One way in which cleaning facility names in order to make them identical may be 
 * For example, changing various activity numbers to SALINAS VALLEY STATE PRISON (SVSP) means we lose that the incident was isolated at one of the mental health facilities.
 * Generalizing the facility name may have us run into issues where the same facility names has different attributes (that you would like would be the same) like whether or not the facility was private, public, or federally run. 
 
+** Other Data Quality Issues Discovered During Facility Renaming**
+* Under Calipatria State Prison we have two separate addresses. 7018 BLAIR RD Calipatria AND HWY 8 AND DUNBAR RD Seeley. I cannot find another facility at HWY 8 and Dunbar RD. I fact I cannot find Dunbar RD. While these could be two separate facilities I cannot determine that. For the time being they will remain under the same name.
+
 **HIFLD Data Issues**
 * There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
 
