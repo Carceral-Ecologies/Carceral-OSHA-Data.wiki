@@ -1,0 +1,7 @@
+OSHA data can be obtained in several ways:
+
+1. Download data from the [OSHA Data Catalog](https://enforcedata.dol.gov/views/data_catalogs.php).
+2. Access data using the [Department of Labor's API](https://developer.dol.gov/health-and-safety/). 
+3. Subset the data you want using the [Department of Labor's Data Exploration Tool](https://enforcedata.dol.gov/views/searchExplorer.php).
+
+We chose option 1 for several reasons. First, the API was not working in late 2019. Second, the data exploration tool is limited in the amount of data you can download thus using it to obtain data for all carceral facility inspections from 2019 and earlier was not an option. Third, related to both of the other two options, once we had downloaded all of the data from the OSHA data catalog directly and began to subset the data to carceral facilities using appropriate NAICS and SIC codes, we realized that some facilities were missing an NAICS or SIC code entirely. Thus, we identified keywords to search establishment names to identify additional facilities. If the API had been working or the data explorer tool had allowed us to download all the data from specific NAICS or SIC codes we actually would had a less complete dataset that simply downloading all the data from the data catalog and subsetting it ourselves. 
