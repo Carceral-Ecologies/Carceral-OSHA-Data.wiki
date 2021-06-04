@@ -3,7 +3,7 @@
 # OSHA's Data Dictionary 
 **OSHA Data Dictionary** - [Source Link](https://enforcedata.dol.gov/views/dd_display.php)
 
-**OSHA Inspection Detail Definitions**-[Source Link](https://www.osha.gov/data/inspection-detail-definitions)
+**OSHA Inspection Detail Definitions** - [Source Link](https://www.osha.gov/data/inspection-detail-definitions)
 
 # The Toxicity Variables
 * **Initial_penalty** - Initial penalty assigned by OSHA for the citations.
