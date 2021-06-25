@@ -107,10 +107,27 @@ One way in which cleaning facility names in order to make them identical may be 
 * Generalizing the facility name may have us run into issues where the same facility names has different attributes (that you would like would be the same) like whether or not the facility was private, public, or federally run. 
 
 ** Other Data Quality Issues Discovered During Facility Renaming**
-* Under Calipatria State Prison we have two separate addresses. 7018 BLAIR RD Calipatria AND HWY 8 AND DUNBAR RD Seeley. I cannot find another facility at HWY 8 and Dunbar RD. I fact I cannot find Dunbar RD. While these could be two separate facilities I cannot determine that. For the time being they will remain under the same name.
+* Under Calipatria State Prison we have two separate addresses. 7018 BLAIR RD Calipatria AND HWY 8 AND DUNBAR RD Seeley. I cannot find another facility at HWY 8 and Dunbar RD. In fact I cannot find Dunbar RD. While these could be two separate facilities I cannot determine that. For the time being they will remain under the same name.
 
 **HIFLD Data Issues**
 * There appears to be an error in the HIFLD data. It says "PITCHESS DETENTION CENTER-EAST" is closed. [However it appears to still be open.](https://locator.lacounty.gov/lac/Location/3068985/los-angeles-county-sheriff---pitchess-detention-center-east-facility)
 
 Date: December 1, 2020
 Contributor: Savannah Hunter
+
+# Owner Types - California Specific
+Evaluation of the dataset reveals that facilities with the same name sometimes have different owner types listed. This kind of inconsistency is problematic because it has to be corrected manually. This, like the fact that the facility names are not uniform already, could indicate that OSHA does not appear to have a uniform naming or record system. Although this error could also have been introduced during the facility name cleaning step. I list the facilities below with two or more owner types and include a note if the issue could have developed because OSHA facility name recording challenges led me to combine facilities that serve multiple functions. 
+
+The following facilities had two or more owner types listed:
+* BARRY J NIDORF 
+* CA DEPT OF STATE HOSPITALS
+* CIM
+* LAC
+* CALIPATRIA - - potential facility naming issue
+* CVSP
+* DVI
+* ISP
+* N.A. CHADERJIAN YOUTH CORRECTIONAL FACILITY - potential facility naming issue
+* PITCHESS DETECTION CENTER - - potential facility naming issue
+* VENTURA YOUTH CORRECTIONAL FACILITY
+
